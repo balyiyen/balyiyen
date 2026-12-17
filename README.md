@@ -1,0 +1,37 @@
+<p align="right"><b>🇹🇷 Türkçe</b> · <a href="README.en.md">🇬🇧 English</a></p>
+
+<p align="center">
+  <img src="docs/kapak.svg" alt="balyiyen" width="100%">
+</p>
+
+<h1 align="center">balyiyen</h1>
+
+<p align="center"><i>Küçük, tek amaçlı araçlar.</i></p>
+
+<p align="center"><img src="docs/ayrac.svg" alt="" width="360"></p>
+
+Kendi işimi görsün diye yazdığım araçları burada topluyorum. Her biri tek bir işi yapıyor: PDF yerleştirme, Telegram botu, OpenWrt paneli, Android istemcisi. Kurulumu kolay, gereksiz bağımlılığı yok.
+
+## Araçlar
+
+| | |
+|---|---|
+| **[Baskı Düzenleyici](https://github.com/balyiyen/baski-duzenleyici)** | PDF ve görselleri kağıt üzerinde mm hassasiyetiyle konumlandırır, yazdırır. |
+| **[Zikirmatik](https://github.com/balyiyen/zikirmatik-app)** | Zikirmatik/tasbih sayacı — Android APK ve tarayıcı sürümü. |
+| **[Çekiliş Botu](https://github.com/balyiyen/cekilis-bot)** | Telegram çekiliş botu, butonlu DM sihirbazı, harici kütüphane yok. |
+| **[OpenCode Mobile](https://github.com/balyiyen/opencode-mobile)** | OpenCode için Android istemci; LAN'dan uzağa otomatik geçiş. |
+| **[Speedlab (LuCI)](https://github.com/balyiyen/luci-app-speedlab)** | OpenWrt paneli için hız testi: YouTube, Instagram, TikTok ve genel hat. |
+| **[Failover Dashboard](https://github.com/balyiyen/opencode-failover-dashboard)** | OpenCode için yerel panel: kota/hata olunca otomatik model değişimi. |
+| **[Projeksiyon Çözünürlük](https://github.com/balyiyen/projeksiyon-cozunurluk-araci)** | VGA projeksiyon çözünürlük ve kırpma düzeltme (Windows, yerel). |
+
+## Nasıl yapılıyor
+
+Vibecoding: fikir benden, kodun çoğu yapay zekâ ile birlikte. Test edilmeden yayına alınmıyor; her araçta ya bir test dosyası ya da elle denenmiş bir akış var.
+
+<p align="center"><img src="docs/ayrac.svg" alt="" width="360"></p>
+
+<p align="center">
+  <a href="https://t.me/yeb_dbm">Telegram</a> · <a href="https://github.com/balyiyen?tab=repositories">Tüm repolar</a>
+</p>
+
+<p align="center"><sub>Vibecoding ile geliştirildi.</sub></p>
