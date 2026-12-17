@@ -1,7 +1,7 @@
 <p align="right"><b>🇹🇷 Türkçe</b> · <a href="README.en.md">🇬🇧 English</a></p>
 
 <p align="center">
-  <img src="docs/kapak.svg" alt="balyiyen" width="100%">
+  <img src="docs/kapak.jpg" alt="Gece sarayı" width="100%">
 </p>
 
 <h1 align="center">balyiyen</h1>
@@ -35,3 +35,5 @@ Vibecoding: fikir benden, kodun çoğu yapay zekâ ile birlikte. Test edilmeden 
 </p>
 
 <p align="center"><sub>Vibecoding ile geliştirildi.</sub></p>
+
+<p align="center"><sub>Kapak fotoğrafı: Topkapı Sarayı Harem — <a href="https://commons.wikimedia.org/wiki/File:Topkapi_Palace_Harem_Interior_Rococo_Room.jpg">Emirrnk1</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></sub></p>

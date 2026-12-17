@@ -1,7 +1,7 @@
 <p align="right"><a href="README.md">🇹🇷 Türkçe</a> · <b>🇬🇧 English</b></p>
 
 <p align="center">
-  <img src="docs/kapak.svg" alt="balyiyen" width="100%">
+  <img src="docs/kapak.jpg" alt="Night palace" width="100%">
 </p>
 
 <h1 align="center">balyiyen</h1>
@@ -35,3 +35,5 @@ Vibecoding: the idea is mine, most of the code is written together with AI. Noth
 </p>
 
 <p align="center"><sub>Built with vibecoding.</sub></p>
+
+<p align="center"><sub>Cover photo: Topkapı Palace Harem — <a href="https://commons.wikimedia.org/wiki/File:Topkapi_Palace_Harem_Interior_Rococo_Room.jpg">Emirrnk1</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></sub></p>
