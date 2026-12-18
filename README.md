@@ -26,7 +26,7 @@ Merhaba, ben balyiyen. Bilgisayarda, telefonda ve tarayıcıda günlük işlerim
 
 ## Nasıl yapılıyor
 
-Vibecoding ile: fikir ve kararlar benden, kodun çoğu yapay zekâ ile birlikte. Test edilmeden yayına alınmıyor — her araçta ya bir test dosyası ya da elle denenmiş bir akış var.
+Tek satır kod yazmayı bilmiyorum. İhtiyaç ve fikirler benden, kodun tamamı yapay zekâ ile yazılıyor: **vibecoding**. Yine de hiçbiri test edilmeden yayına alınmıyor — her araçta ya bir test dosyası ya da elle denenmiş bir akış var.
 
 <p align="center"><img src="docs/ayrac.svg" alt="" width="360"></p>
 
@@ -34,6 +34,6 @@ Vibecoding ile: fikir ve kararlar benden, kodun çoğu yapay zekâ ile birlikte.
   <a href="https://t.me/yeb_dbm">Telegram</a> · <a href="https://github.com/balyiyen?tab=repositories">Tüm repolar</a>
 </p>
 
-<p align="center"><sub>Vibecoding ile geliştirildi.</sub></p>
+<p align="center"><sub>Vibecoding ile geliştirildi — tek satır kod yazmadan.</sub></p>
 
 <p align="center"><sub>Kapak fotoğrafı: Topkapı Sarayı Harem — <a href="https://commons.wikimedia.org/wiki/File:Topkapi_Palace_Harem_Interior_Rococo_Room.jpg">Emirrnk1</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></sub></p>

@@ -26,7 +26,7 @@ Hi, I'm balyiyen. I write tools that make everyday work easier — on the comput
 
 ## How it's made
 
-Vibecoding: the ideas and decisions are mine, most of the code is written together with AI. Nothing ships untested — every tool has either a test file or a manually verified flow.
+I don't know how to write a single line of code. The needs and ideas are mine, the code is written entirely with AI: **vibecoding**. Still, nothing ships untested — every tool has either a test file or a manually verified flow.
 
 <p align="center"><img src="docs/ayrac.svg" alt="" width="360"></p>
 
@@ -34,6 +34,6 @@ Vibecoding: the ideas and decisions are mine, most of the code is written togeth
   <a href="https://t.me/yeb_dbm">Telegram</a> · <a href="https://github.com/balyiyen?tab=repositories">All repositories</a>
 </p>
 
-<p align="center"><sub>Built with vibecoding.</sub></p>
+<p align="center"><sub>Built with vibecoding — without writing a single line of code.</sub></p>
 
 <p align="center"><sub>Cover photo: Topkapı Palace Harem — <a href="https://commons.wikimedia.org/wiki/File:Topkapi_Palace_Harem_Interior_Rococo_Room.jpg">Emirrnk1</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></sub></p>
