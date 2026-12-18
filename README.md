@@ -6,11 +6,11 @@
 
 <h1 align="center">balyiyen</h1>
 
-<p align="center"><i>Küçük, tek amaçlı araçlar.</i></p>
+<p align="center"><i>İhtiyaçtan doğan araçlar.</i></p>
 
 <p align="center"><img src="docs/ayrac.svg" alt="" width="360"></p>
 
-Kendi işimi görsün diye yazdığım araçları burada topluyorum. Her biri tek bir işi yapıyor: PDF yerleştirme, Telegram botu, OpenWrt paneli, Android istemcisi. Kurulumu kolay, gereksiz bağımlılığı yok.
+Merhaba, ben balyiyen. Bilgisayarda, telefonda ve tarayıcıda günlük işlerimi kolaylaştıran araçlar yazıyorum: PDF'leri kağıda yerleştirmekten Telegram çekilişine, zikirmatikten OpenWrt hız testine kadar. Hepsi açık kaynak; kurulumu kolay, reklamsız, gereksiz bağımlılığı yok.
 
 ## Araçlar
 
@@ -26,7 +26,7 @@ Kendi işimi görsün diye yazdığım araçları burada topluyorum. Her biri te
 
 ## Nasıl yapılıyor
 
-Vibecoding: fikir benden, kodun çoğu yapay zekâ ile birlikte. Test edilmeden yayına alınmıyor; her araçta ya bir test dosyası ya da elle denenmiş bir akış var.
+Vibecoding ile: fikir ve kararlar benden, kodun çoğu yapay zekâ ile birlikte. Test edilmeden yayına alınmıyor — her araçta ya bir test dosyası ya da elle denenmiş bir akış var.
 
 <p align="center"><img src="docs/ayrac.svg" alt="" width="360"></p>
 

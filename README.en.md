@@ -6,11 +6,11 @@
 
 <h1 align="center">balyiyen</h1>
 
-<p align="center"><i>Small, single-purpose tools.</i></p>
+<p align="center"><i>Tools born from need.</i></p>
 
 <p align="center"><img src="docs/ayrac.svg" alt="" width="360"></p>
 
-Tools I build because I need them. Each one does a single job: placing PDFs, a Telegram bot, an OpenWrt panel, an Android client. Easy to install, no unnecessary dependencies.
+Hi, I'm balyiyen. I write tools that make everyday work easier — on the computer, the phone and the browser: from placing PDFs on paper to Telegram giveaways, from a prayer-bead counter to OpenWrt speed tests. All open source; easy to install, ad-free, no unnecessary dependencies.
 
 ## Tools
 
@@ -26,7 +26,7 @@ Tools I build because I need them. Each one does a single job: placing PDFs, a T
 
 ## How it's made
 
-Vibecoding: the idea is mine, most of the code is written together with AI. Nothing ships untested — every tool has either a test file or a manually verified flow.
+Vibecoding: the ideas and decisions are mine, most of the code is written together with AI. Nothing ships untested — every tool has either a test file or a manually verified flow.
 
 <p align="center"><img src="docs/ayrac.svg" alt="" width="360"></p>
 
