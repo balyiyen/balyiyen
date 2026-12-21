@@ -26,7 +26,7 @@ Hi, I'm balyiyen. I write tools that make everyday work easier — on the comput
 
 ## How it's made
 
-I don't know how to write a single line of code. The needs and ideas are mine, the code is written entirely with AI: **vibecoding**. Still, nothing ships untested — every tool has either a test file or a manually verified flow.
+The needs and ideas are mine, all of the code is written with AI: vibecoding.
 
 <p align="center"><img src="docs/ayrac.svg" alt="" width="360"></p>
 

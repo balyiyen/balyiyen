@@ -26,7 +26,7 @@ Merhaba, ben balyiyen. Bilgisayarda, telefonda ve tarayıcıda günlük işlerim
 
 ## Nasıl yapılıyor
 
-Tek satır kod yazmayı bilmiyorum. İhtiyaç ve fikirler benden, kodun tamamı yapay zekâ ile yazılıyor: **vibecoding**. Yine de hiçbiri test edilmeden yayına alınmıyor — her araçta ya bir test dosyası ya da elle denenmiş bir akış var.
+İhtiyaç ve fikirler benden, kodun tamamı yapay zekâ ile yazılıyor: vibecoding.
 
 <p align="center"><img src="docs/ayrac.svg" alt="" width="360"></p>
 
