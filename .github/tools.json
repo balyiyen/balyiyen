@@ -1,0 +1,94 @@
+{
+  "$comment": "Profil tablosu ayarları. 'repos' içindeki sıra tabloda korunur. Yeni bir repoya özel ad/açıklama vermek için buraya ekle; vermezsen repo adı ve GitHub açıklaması kullanılır. 'exclude' içindekiler tabloya hiç eklenmez.",
+  "exclude": ["balyiyen", "readme-preview"],
+  "repos": [
+    {
+      "repo": "baski-duzenleyici",
+      "tr": {
+        "name": "Baskı Düzenleyici",
+        "desc": "PDF ve görselleri kağıt üzerinde mm hassasiyetiyle konumlandırır, yazdırır."
+      },
+      "en": {
+        "name": "Print Layout",
+        "desc": "Places PDFs and images on paper with millimetre precision, then prints."
+      }
+    },
+    {
+      "repo": "zikirmatik-app",
+      "tr": {
+        "name": "Zikirmatik",
+        "desc": "Zikirmatik/tesbih sayacı — Android APK ve tarayıcı sürümü."
+      },
+      "en": {
+        "name": "Zikirmatik",
+        "desc": "Prayer-bead counter — Android APK and a browser version."
+      }
+    },
+    {
+      "repo": "cekilis-bot",
+      "tr": {
+        "name": "Çekiliş Botu",
+        "desc": "Telegram çekiliş botu, butonlu DM sihirbazı, harici kütüphane yok."
+      },
+      "en": {
+        "name": "Giveaway Bot",
+        "desc": "Telegram giveaway bot with a button-driven DM wizard, no external libs."
+      }
+    },
+    {
+      "repo": "opencode-mobile",
+      "tr": {
+        "name": "OpenCode Mobile",
+        "desc": "OpenCode için Android istemci; LAN'dan uzağa otomatik geçiş."
+      },
+      "en": {
+        "name": "OpenCode Mobile",
+        "desc": "Android client for OpenCode; automatic LAN-to-remote fallback."
+      }
+    },
+    {
+      "repo": "luci-app-speedlab",
+      "tr": {
+        "name": "Speedlab (LuCI)",
+        "desc": "OpenWrt paneli için hız testi: YouTube, Instagram, TikTok ve genel hat."
+      },
+      "en": {
+        "name": "Speedlab (LuCI)",
+        "desc": "OpenWrt panel for speed tests: YouTube, Instagram, TikTok and a general check."
+      }
+    },
+    {
+      "repo": "opencode-failover-dashboard",
+      "tr": {
+        "name": "Failover Dashboard",
+        "desc": "OpenCode için yerel panel: kota/hata olunca otomatik model değişimi."
+      },
+      "en": {
+        "name": "Failover Dashboard",
+        "desc": "Local dashboard for OpenCode: automatic model failover on quota/errors."
+      }
+    },
+    {
+      "repo": "projeksiyon-cozunurluk-araci",
+      "tr": {
+        "name": "Projeksiyon Çözünürlük",
+        "desc": "VGA projeksiyon çözünürlük ve kırpma düzeltme (Windows, yerel)."
+      },
+      "en": {
+        "name": "Projector Resolution",
+        "desc": "VGA projector resolution and cropping fix (Windows, local)."
+      }
+    },
+    {
+      "repo": "telegram-medya-indirme-bot",
+      "tr": {
+        "name": "Medya İndirme Botu",
+        "desc": "Telegram medya indirme botu — YouTube, Instagram, TikTok, X, Facebook (yt-dlp)."
+      },
+      "en": {
+        "name": "Media Downloader Bot",
+        "desc": "Telegram media downloader bot — YouTube, Instagram, TikTok, X, Facebook (yt-dlp)."
+      }
+    }
+  ]
+}

@@ -14,6 +14,7 @@ Merhaba, ben balyiyen. Bilgisayarda, telefonda ve tarayıcıda günlük işlerim
 
 ## Araçlar
 
+<!-- TOOLS:START -->
 | | |
 |---|---|
 | **[Baskı Düzenleyici](https://github.com/balyiyen/baski-duzenleyici)** | PDF ve görselleri kağıt üzerinde mm hassasiyetiyle konumlandırır, yazdırır. |
@@ -23,6 +24,8 @@ Merhaba, ben balyiyen. Bilgisayarda, telefonda ve tarayıcıda günlük işlerim
 | **[Speedlab (LuCI)](https://github.com/balyiyen/luci-app-speedlab)** | OpenWrt paneli için hız testi: YouTube, Instagram, TikTok ve genel hat. |
 | **[Failover Dashboard](https://github.com/balyiyen/opencode-failover-dashboard)** | OpenCode için yerel panel: kota/hata olunca otomatik model değişimi. |
 | **[Projeksiyon Çözünürlük](https://github.com/balyiyen/projeksiyon-cozunurluk-araci)** | VGA projeksiyon çözünürlük ve kırpma düzeltme (Windows, yerel). |
+| **[Medya İndirme Botu](https://github.com/balyiyen/telegram-medya-indirme-bot)** | Telegram medya indirme botu — YouTube, Instagram, TikTok, X, Facebook (yt-dlp). |
+<!-- TOOLS:END -->
 
 ## Nasıl yapılıyor
 

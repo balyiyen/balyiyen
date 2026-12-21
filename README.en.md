@@ -14,6 +14,7 @@ Hi, I'm balyiyen. I write tools that make everyday work easier — on the comput
 
 ## Tools
 
+<!-- TOOLS:START -->
 | | |
 |---|---|
 | **[Print Layout](https://github.com/balyiyen/baski-duzenleyici)** | Places PDFs and images on paper with millimetre precision, then prints. |
@@ -23,6 +24,8 @@ Hi, I'm balyiyen. I write tools that make everyday work easier — on the comput
 | **[Speedlab (LuCI)](https://github.com/balyiyen/luci-app-speedlab)** | OpenWrt panel for speed tests: YouTube, Instagram, TikTok and a general check. |
 | **[Failover Dashboard](https://github.com/balyiyen/opencode-failover-dashboard)** | Local dashboard for OpenCode: automatic model failover on quota/errors. |
 | **[Projector Resolution](https://github.com/balyiyen/projeksiyon-cozunurluk-araci)** | VGA projector resolution and cropping fix (Windows, local). |
+| **[Media Downloader Bot](https://github.com/balyiyen/telegram-medya-indirme-bot)** | Telegram media downloader bot — YouTube, Instagram, TikTok, X, Facebook (yt-dlp). |
+<!-- TOOLS:END -->
 
 ## How it's made
 

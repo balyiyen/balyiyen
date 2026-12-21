@@ -1,0 +1,40 @@
+name: Profil araç tablosunu güncelle
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # her gün 03:00 UTC (Türkiye 06:00)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-tools
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Tabloyu üret
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/update-tools.mjs
+
+      - name: Değişiklik varsa commit'le
+        run: |
+          if git diff --quiet -- README.md README.en.md; then
+            echo "Değişiklik yok."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md README.en.md
+          git commit -m "Araç tablosu otomatik güncellendi"
+          git push
