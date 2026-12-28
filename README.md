@@ -25,6 +25,7 @@ Merhaba, ben balyiyen. Bilgisayarda, telefonda ve tarayıcıda günlük işlerim
 | **[Failover Dashboard](https://github.com/balyiyen/opencode-failover-dashboard)** | OpenCode için yerel panel: kota/hata olunca otomatik model değişimi. |
 | **[Projeksiyon Çözünürlük](https://github.com/balyiyen/projeksiyon-cozunurluk-araci)** | VGA projeksiyon çözünürlük ve kırpma düzeltme (Windows, yerel). |
 | **[Medya İndirme Botu](https://github.com/balyiyen/telegram-medya-indirme-bot)** | Telegram medya indirme botu — YouTube, Instagram, TikTok, X, Facebook (yt-dlp). |
+| **[opencode-ajan-kurallari](https://github.com/balyiyen/opencode-ajan-kurallari)** | AI kodlama ajanlari icin genel calisma kurallari (AGENTS.md) + tikla-kopyala web araci |
 <!-- TOOLS:END -->
 
 ## Nasıl yapılıyor

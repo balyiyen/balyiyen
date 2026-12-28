@@ -25,6 +25,7 @@ Hi, I'm balyiyen. I write tools that make everyday work easier — on the comput
 | **[Failover Dashboard](https://github.com/balyiyen/opencode-failover-dashboard)** | Local dashboard for OpenCode: automatic model failover on quota/errors. |
 | **[Projector Resolution](https://github.com/balyiyen/projeksiyon-cozunurluk-araci)** | VGA projector resolution and cropping fix (Windows, local). |
 | **[Media Downloader Bot](https://github.com/balyiyen/telegram-medya-indirme-bot)** | Telegram media downloader bot — YouTube, Instagram, TikTok, X, Facebook (yt-dlp). |
+| **[opencode-ajan-kurallari](https://github.com/balyiyen/opencode-ajan-kurallari)** | AI kodlama ajanlari icin genel calisma kurallari (AGENTS.md) + tikla-kopyala web araci |
 <!-- TOOLS:END -->
 
 ## How it's made
