@@ -89,6 +89,28 @@
         "name": "Media Downloader Bot",
         "desc": "Telegram media downloader bot — YouTube, Instagram, TikTok, X, Facebook (yt-dlp)."
       }
+    },
+    {
+      "repo": "luci-app-speed-history",
+      "tr": {
+        "name": "Speed History (LuCI)",
+        "desc": "OpenWrt LuCI için saatlik ve cihaz bazlı tepe bant genişliği izleme."
+      },
+      "en": {
+        "name": "Speed History (LuCI)",
+        "desc": "Hourly and per-device peak bandwidth monitoring for OpenWrt LuCI."
+      }
+    },
+    {
+      "repo": "opencode-ajan-kurallari",
+      "tr": {
+        "name": "OpenCode Ajan Kuralları",
+        "desc": "AI kodlama ajanları için genel çalışma kuralları (AGENTS.md) — seçip kopyalayabileceğin tıkla-kopyala web aracı."
+      },
+      "en": {
+        "name": "OpenCode Agent Rules",
+        "desc": "General working rules for AI coding agents (AGENTS.md) — a click-and-copy web tool to pick what you need."
+      }
     }
   ]
 }
