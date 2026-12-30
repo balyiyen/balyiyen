@@ -17,7 +17,7 @@ Merhaba, ben balyiyen. Bilgisayarda, telefonda ve tarayıcıda günlük işlerim
 <!-- TOOLS:START -->
 | | |
 |---|---|
-| **[Baskı Düzenleyici](https://github.com/balyiyen/baski-duzenleyici)** | PDF ve görselleri kağıt üzerinde mm hassasiyetiyle konumlandırır, yazdırır. |
+| **[Baskı Düzenleyici](https://github.com/balyiyen/baski-duzenleyici)** | PDF ve görselleri kağıt üzerinde mm hassasiyetiyle konumlandırır, yazdırır — Windows ve Android. |
 | **[Zikirmatik](https://github.com/balyiyen/zikirmatik-app)** | Zikirmatik/tesbih sayacı — Android APK ve tarayıcı sürümü. |
 | **[Çekiliş Botu](https://github.com/balyiyen/cekilis-bot)** | Telegram çekiliş botu, butonlu DM sihirbazı, harici kütüphane yok. |
 | **[OpenCode Mobile](https://github.com/balyiyen/opencode-mobile)** | OpenCode için Android istemci; LAN'dan uzağa otomatik geçiş. |

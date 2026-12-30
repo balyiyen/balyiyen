@@ -17,7 +17,7 @@ Hi, I'm balyiyen. I write tools that make everyday work easier — on the comput
 <!-- TOOLS:START -->
 | | |
 |---|---|
-| **[Print Layout](https://github.com/balyiyen/baski-duzenleyici)** | Places PDFs and images on paper with millimetre precision, then prints. |
+| **[Print Layout](https://github.com/balyiyen/baski-duzenleyici)** | Places PDFs and images on paper with millimetre precision, then prints — Windows and Android. |
 | **[Zikirmatik](https://github.com/balyiyen/zikirmatik-app)** | Prayer-bead counter — Android APK and a browser version. |
 | **[Giveaway Bot](https://github.com/balyiyen/cekilis-bot)** | Telegram giveaway bot with a button-driven DM wizard, no external libs. |
 | **[OpenCode Mobile](https://github.com/balyiyen/opencode-mobile)** | Android client for OpenCode; automatic LAN-to-remote fallback. |

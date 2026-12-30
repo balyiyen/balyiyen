@@ -6,11 +6,11 @@
       "repo": "baski-duzenleyici",
       "tr": {
         "name": "Baskı Düzenleyici",
-        "desc": "PDF ve görselleri kağıt üzerinde mm hassasiyetiyle konumlandırır, yazdırır."
+        "desc": "PDF ve görselleri kağıt üzerinde mm hassasiyetiyle konumlandırır, yazdırır — Windows ve Android."
       },
       "en": {
         "name": "Print Layout",
-        "desc": "Places PDFs and images on paper with millimetre precision, then prints."
+        "desc": "Places PDFs and images on paper with millimetre precision, then prints — Windows and Android."
       }
     },
     {
